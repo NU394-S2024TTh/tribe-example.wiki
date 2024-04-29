@@ -13,7 +13,7 @@ The wiki can be seperately cloned from github into a directory called `myproj.wi
     git clone https://github.com/NU394-S2024TTh/tribe-example.wiki.git myproj.wiki
 ```
 # Attribution
-to help with attributing work in the wiki; please indicate who and what team worked on authoring the page, e.g. (written by team gray @toddwseattle).   Wikis are repos; so the commits can help with who authored what.  If a "guild" is working on a page, create a page indicating who is in the guild that authored the page; e.g.
+to help with attributing work in the wiki; please indicate who and what team worked on authoring the page, e.g. (written by team gray @toddwseattle).   Wikis are repos; so the commits can help with who authored what but we expect you to collaborate so the commits will only sort of be representative.  If a "guild" is working on a page, create a page indicating who is in the guild that authored the page; e.g.
 
 Teaching Guild
 
