@@ -18,6 +18,6 @@ to help with attributing work in the wiki; please indicate who and what team wor
 Teaching Guild
 
 |Team|Name|
------------
+-----|------
 |Gray| Todd Warren |
 |Gray| Paula Kayango |
