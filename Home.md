@@ -7,5 +7,5 @@ Additionally, the home page should link to an area for the tribe's [[Organizatio
 
 The wiki can be seperately cloned from github into a directory called `myproj.wiki` by executing the following command:
 ```bash
-    git clone https://github.com/NU394-S2024TTh/tribe-example.wiki myproj.wiki
+    git clone https://github.com/NU394-S2024TTh/tribe-example.wiki.git myproj.wiki
 ```
