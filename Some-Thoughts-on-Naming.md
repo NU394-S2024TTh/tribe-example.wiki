@@ -1,7 +1,3 @@
-Here's your HTML content converted to Markdown:
-
----
-
 Many teams in the first project talked about wanting to adhere to more standards as part of putting together their project. This page is a few ideas.
 
 ## File Structure
