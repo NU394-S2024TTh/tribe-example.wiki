@@ -2,11 +2,8 @@ Many teams in the first project talked about wanting to adhere to more standards
 
 ## File Structure
 
-First, in terms of project structure, a common method is to separate by structure functionally; in this case "containers" (i.e., React components that contain other components) go in a containers folder. Components that are used by multiple containers go in a components folder. Hooks go in a hooks folder, handlers go in a handlers folder. A flat structure with a component per file could be used; or alternatively components can be placed in subfolders.
+First, in terms of project structure, a common method is to separate by structure functionally; in this case "containers" (i.e., React components that contain other components) go in a containers folder. Components that are used by multiple containers go in a components folder. Hooks go in a hooks folder, handlers go in a handlers folder. A flat structure with a component per file could be used; or alternatively components can be placed in subfolders (a visual example is provided in canvas)
 
-| Flat: | Folders: |
-| --- | --- |
-| `src`<br>`|--components`<br>`    |--toolbar.tsx`<br>`    |--menuitem.tsx`<br>`    |--avatar.tsx`<br>`    |--usereditform.tsx`<br>` |--containers`<br>`    |--homescreen.tsx`<br>`    |--dashboard.tsx`<br>`    |--userprofile.tsx` | `|--components`<br>`    |--toolbar`<br>`       |--index.tsx`<br>`    |--menuitem`<br>`        |--index.tsx`<br>`    |--avatar`<br>`         |--index.tsx`<br>`    |--usereditform`<br>`         |--index.tsx`<br>` |--containers`<br>`    |--homescreen`<br>`        |--index.tsx`<br>`    |--dashboard`<br>`        |--index.tsx`<br>`    |--userprofile`<br>`        |--index.tsx` |
 
 The benefit of folders, especially if locally scoped CSS in JavaScript is used, the styling can be placed in the folder; as can separate files that might have the definition of the properties. The disadvantage is the hierarchy gets deeper; also if the "index" convention is used, it is easy to get confused between the index files.
 
