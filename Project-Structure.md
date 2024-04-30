@@ -12,7 +12,7 @@ For example, the template project folder has the following structure:
     + resources
     + src
 ```
-the project is strcutred as 3 npm project functions, shared, and web.
+the project is structured as 3 npm project functions, shared, and web.
 
-Web is a react typescript application.  within src; we sort components this way:
+Web is a react typescript application.  How are components structured? what are the rules around shared? (implicitly it would be functions and types that can be used either in firebase functions or in react components).  Reference
 ...
